@@ -1,0 +1,229 @@
+/*HEADER 
+***************************************************************************
+*1*
+*************************************************************************
+*/
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Poppins", Times, serif;
+    background-color: #f7f7f7;
+}
+
+.hero{
+    padding: 100px; 
+}
+
+.hero_title{
+    color: black;
+}
+
+.hero__description{
+    color: #32cd8a;
+}
+
+.hero__highlight{
+    color: #dbfbe0;
+}
+
+
+/*Sub sections 
+*************************************************************************
+*2*
+*************************************************************************
+*/ 
+
+.feature{
+    padding: 100px;
+}
+
+.feature__item {
+    padding: 30px;
+}
+
+.feature__title {
+    font-size: 32px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #23c93c;
+    margin-bottom: 10px;
+}
+
+.feature__title--selected {
+    text-decoration: underline;
+}
+
+.feature__description {
+    text-align: right;
+    letter-spacing: 0.5rem;
+    line-height: 1.2rem;
+    word-spacing: 3rem;
+    white-space: pre-wrap;
+}
+div {
+    color: blue;
+}
+
+/*
+*********************************************************************************************************
+*3* Colors - Call to Action Section
+*********************************************************************************************************
+*/
+
+.cta { 
+    padding: 100px;
+    background-color: #5bb471;
+    color: #ffff;
+    text-align: center;
+}
+
+.cta__description {
+    padding: 15px;
+    color: #dbdbdb;
+}
+
+button {
+    color: none;
+    border: none;
+}
+
+.cta__button {
+    padding: 10px 20px;
+}
+
+/*
+*********************************************************************************************************
+*4* Colors - Call to Action Section
+*********************************************************************************************************
+*/
+.video {
+    text-align: center;
+    padding: 100px;
+    font-weight: 500;
+
+}
+
+.video__title {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.video__description {
+    margin-top: 10px;
+    font-weight: 300;
+    color: #6e6e6e;
+}
+
+.video__controls {
+    margin-top: 20px;
+}
+
+.video__button {
+    border: 1px solid #5bb471;
+    background: none;
+    padding: 10px 20px;
+}
+
+.video__button--primary {
+    margin-right: 10px;
+} 
+
+.video__container {
+    margin-top: 20px;
+    background-color: #ccc;
+    width: 100%;
+    height: 500px;
+    box-shadow: 1px 5px 14px 5px rgba(0,0,0,0.51);
+}
+
+/*
+*********************************************************************************************************
+*5* Flex - Programs section
+*********************************************************************************************************
+*/
+
+.programs {
+    padding: 100px;
+    background-color: #eee;
+    padding-bottom: 200px;
+}
+
+.programs__cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.programs__card {
+    background-color: #b5b5b5;
+    padding: 30px;
+    width: 30%;
+    height: 400px;
+}
+
+/*
+*********************************************************************************************************
+*6* HTML Element & Images- Form Section 
+*********************************************************************************************************
+*/
+
+.element {
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+    gap: 60px;
+    background-color: #f8f9fa;
+}
+
+.element__left {
+    flex: 1;
+}
+
+.element__right {
+    flex: 1;
+}
+
+.element__subtitle {
+    color: #5d5d5d;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.element__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.element__placeholder {
+    background-color: grey;
+    width: 100%;
+    height: 100%;
+}
+
+.element__list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.element__list-item {
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+    color: #5d5d5d;
+}
+
+.element__list-item:before {
+    content: "→";
+    margin-right: 10px;
+    color: #34c759;
+}
+
+.element__form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
